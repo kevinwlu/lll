@@ -40,6 +40,7 @@
 * [DPT vaccine](https://en.wikipedia.org/wiki/DPT_vaccine)
 * [Human serum albumin](https://en.wikipedia.org/wiki/Human_serum_albumin) (HSA)
 * [Vagus nerve](https://en.wikipedia.org/wiki/Vagus_nerve)
+  * [Non-invasive vagus nerve stimulation devices](https://en.wikipedia.org/wiki/Non-invasive_vagus_nerve_stimulation_devices) (nVNS)
 ---
 * [Kombucha](https://en.wikipedia.org/wiki/Kombucha)
 * [Kefir](https://en.wikipedia.org/wiki/Kefir)
