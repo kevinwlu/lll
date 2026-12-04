@@ -377,6 +377,7 @@ Source: [Data Science Dojo](https://www.linkedin.com/posts/data-science-dojo_gen
   * [Udio](https://en.wikipedia.org/wiki/Udio)
 * [Artificial intelligence art](https://en.wikipedia.org/wiki/Artificial_intelligence_art)
 * [Principles for Using Generative A․I․ in The Times’s Newsroom](https://www.nytco.com/press/principles-for-using-generative-a%e2%80%a4i%e2%80%a4-in-the-timess-newsroom/), May 9, 2024
+* [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering)
 ## AI in AV
 * [15.ai](https://en.wikipedia.org/wiki/15.ai)
 * [Audio deepfake](https://en.wikipedia.org/wiki/Audio_deepfake)
