@@ -37,6 +37,7 @@
 * [Spoke–hub distribution paradigm](https://en.wikipedia.org/wiki/Spoke%E2%80%93hub_distribution_paradigm)
 * [State of the art](https://en.wikipedia.org/wiki/State_of_the_art) (SOTA)
 * [SWOT analysis](https://en.wikipedia.org/wiki/SWOT_analysis): strengths, weaknesses, opportunities, threats
+* [Synectics](https://en.wikipedia.org/wiki/Synectics)
 * [Taxonomy](https://en.wikipedia.org/wiki/Taxonomy)
 * [TL;DR](https://en.wikipedia.org/wiki/TL;DR)
 * [TRIZ](https://en.wikipedia.org/wiki/TRIZ) theory of inventive [problem solving](https://en.wikipedia.org/wiki/Problem_solving)
