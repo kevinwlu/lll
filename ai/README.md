@@ -5,20 +5,21 @@ Source: [Data Science Dojo](https://www.linkedin.com/posts/data-science-dojo_gen
 * [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) (AI)
   * [Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender](https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/), February 2, 2026
   * [Report of MIT’s Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training](https://aiandeducation.mit.edu/report/), August 13, 2026
-* [Doomsday Clock](https://en.wikipedia.org/wiki/Doomsday_Clock)
+* [AI data center](https://en.wikipedia.org/wiki/AI_data_center)
+* [AI Resources at IEEE](https://ai.ieee.org/)
+* [AI Revolution - YouTube](https://www.youtube.com/@airevolutionx)
 * [Existential risk from artificial intelligence](https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence)
   * [A call for collective action on cyber defense](https://openai.com/collective-cyberdefense/), August 27, 2026
   * [Anthropic Risk Report: February 2026](https://www-cdn.anthropic.com/f4294ebe6210558c62226f44bd5c716f9cb80add/Redacted%20Risk%20Report%20Feb%202026.pdf)
   * [Anthropic Risk Report: August 2026](https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf)
   * [We Must Pace the Frontier](https://darioamodei.com/post/we-must-pace-the-frontier), September 2026
+  * [Doomsday Clock](https://en.wikipedia.org/wiki/Doomsday_Clock)
   * [Evan Hubinger](https://www.alignmentforum.org/users/evhub)
     * [Google Scholar](https://scholar.google.com/citations?user=LRivg1cAAAAJ&hl=en)
   * [Jacob Coxon](https://en.wikipedia.org/wiki/Jacob_Coxon)
   * [The Hugging Face incident and other third-party impact from misaligned models](https://openai.com/hugging-face-incident-and-misalignment/)
   * [Recursive self-improvement](https://en.wikipedia.org/wiki/Recursive_self-improvement)
-* [AI Resources at IEEE](https://ai.ieee.org/)
-* [Why do we take LLMs seriously as a potential source of biorisk?](https://www.anthropic.com/research/biorisk), September 5, 2025
-* [AI Revolution - YouTube](https://www.youtube.com/@airevolutionx)
+  * [Why do we take LLMs seriously as a potential source of biorisk?](https://www.anthropic.com/research/biorisk), September 5, 2025
 * [Four Species of AI](https://www.linkedin.com/pulse/four-species-ai-geoffrey-moore-zjuyc/), February 26, 2026
   * [Geoffrey Moore](https://en.wikipedia.org/wiki/Geoffrey_Moore)
   * [Flipping the 80/20 rule in the Era of AI](https://engage.ieee.org/rs/756-GPH-899/images/IEEE-Industry-Newsletter-June-2026.html), June 2026
