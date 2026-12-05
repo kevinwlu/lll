@@ -50,8 +50,6 @@
   * [Lunar distance](https://en.wikipedia.org/wiki/Lunar_distance) (LD)
 * [Astronomical coordinate systems](https://en.wikipedia.org/wiki/Astronomical_coordinate_systems)
   * [Galactic coordinate system](https://en.wikipedia.org/wiki/Galactic_coordinate_system)
-* [Beta Pictoris b](https://en.wikipedia.org/wiki/Beta_Pictoris_b) 
-  * [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/html/2609.16720v1), September 15, 2026
 * [Carrington Event](https://en.wikipedia.org/wiki/Carrington_Event)
 * [Causal sets](https://en.wikipedia.org/wiki/Causal_sets)
 * [Comet](https://en.wikipedia.org/wiki/Comet)
@@ -110,7 +108,10 @@
 * [Exoplanet](https://en.wikipedia.org/wiki/Exoplanet)
   * [NASA Exoplanet Archive](https://en.wikipedia.org/wiki/NASA_Exoplanet_Archive)
   * [Contributed Data Sets](https://exoplanetarchive.ipac.caltech.edu/docs/contributed_data.html)
+  * [Beta Pictoris b](https://en.wikipedia.org/wiki/Beta_Pictoris_b) 
+  * [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/html/2609.16720v1), September 15, 2026
   * [K2-18b](https://en.wikipedia.org/wiki/K2-18b) 
+  * [Proxima Centauri c](https://en.wikipedia.org/wiki/Proxima_Centauri_c)
 * [Interstellar object](https://en.wikipedia.org/wiki/Interstellar_object)
   * [CNEOS 2014-01-08](https://en.wikipedia.org/wiki/CNEOS_2014-01-08)
   * [ʻOumuamua](https://en.wikipedia.org/wiki/%CA%BBOumuamua)
