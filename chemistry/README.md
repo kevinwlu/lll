@@ -30,6 +30,7 @@
 * [Radium Girls](https://en.wikipedia.org/wiki/Radium_Girls)
 * [Red mud](https://en.wikipedia.org/wiki/Red_mud) or [bauxite](https://en.wikipedia.org/wiki/Bauxite) residue
   * [IB2](https://ib2.com/) 
+* [Robert Alonzo Welch](https://en.wikipedia.org/wiki/Robert_Alonzo_Welch) 1872&mdash;1952
 * [Samarium](https://en.wikipedia.org/wiki/Samarium) is a chemical element with the symbol Sm and atomic number 62
   * [Samarium–cobalt magnet](https://en.wikipedia.org/wiki/Samarium%E2%80%93cobalt_magnet)
 * [Single-molecule electric motor](https://en.wikipedia.org/wiki/Single-molecule_electric_motor)
