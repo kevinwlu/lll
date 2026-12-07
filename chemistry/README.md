@@ -22,6 +22,7 @@
 * [MolAR](https://mtzgroup.github.io/molar/)
   * [App](https://apps.apple.com/us/app/molar-augmented-reality/id1559504847?platform=iphone)
 * [Nigel Braun](https://arndtsen-group.mcgill.ca/nigel.html) | [Videos](https://www.youtube.com/@NileRed/videos)
+* [Norman Hackerman](https://en.wikipedia.org/wiki/Norman_Hackerman) 1912&mdash;2007
 * [Peptide](https://en.wikipedia.org/wiki/Peptide)
 * [Phoenix Tailings](https://phoenixtailings.com/) rare earth refining
 * [ProFET](https://github.com/ddofer/ProFET) (Protein Feature Engineering Toolkit) for Machine Learning
@@ -31,6 +32,8 @@
 * [Red mud](https://en.wikipedia.org/wiki/Red_mud) or [bauxite](https://en.wikipedia.org/wiki/Bauxite) residue
   * [IB2](https://ib2.com/) 
 * [Robert Alonzo Welch](https://en.wikipedia.org/wiki/Robert_Alonzo_Welch) 1872&mdash;1952
+  * [Robert A. Welch Foundation](https://en.wikipedia.org/wiki/Robert_A._Welch_Foundation)
+  * [Welch Award in Chemistry](https://en.wikipedia.org/wiki/Welch_Award_in_Chemistry)
 * [Samarium](https://en.wikipedia.org/wiki/Samarium) is a chemical element with the symbol Sm and atomic number 62
   * [Samarium–cobalt magnet](https://en.wikipedia.org/wiki/Samarium%E2%80%93cobalt_magnet)
 * [Single-molecule electric motor](https://en.wikipedia.org/wiki/Single-molecule_electric_motor)
