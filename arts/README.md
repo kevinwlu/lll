@@ -122,6 +122,8 @@
 * [Remix](https://en.wikipedia.org/wiki/Remix)
 * [*Sunday in the Park with George*](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George)
 ---
+* [Ahmad Jamal](https://en.wikipedia.org/wiki/Ahmad_Jamal) 1930&mdash;2023
+---
 * [Fightin' Texas Aggie Band](https://en.wikipedia.org/wiki/Fightin'_Texas_Aggie_Band)
 * [Top Secret Drum Corps](https://en.wikipedia.org/wiki/Top_Secret_Drum_Corps)
 ## Dance
