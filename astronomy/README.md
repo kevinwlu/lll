@@ -77,6 +77,8 @@
 * [Solar cycle](https://en.wikipedia.org/wiki/Solar_cycle)
 * [Space weather](https://en.wikipedia.org/wiki/Space_weather)
 * [Van Allen radiation belt](https://en.wikipedia.org/wiki/Van_Allen_radiation_belt)
+* [Welopōʻai](https://en.wikipedia.org/wiki/Welop%C5%8D%CA%BBai)
+  * [Welopō‘ai: A peculiar triple system 8 pc from the Sun](https://www.aanda.org/articles/aa/full_html/2026/11/aa61214-26/aa61214-26.html)
 ---
 * [Big Bang](https://en.wikipedia.org/wiki/Big_Bang)
 * [Dark matter](https://en.wikipedia.org/wiki/Dark_matter)
