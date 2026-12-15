@@ -5,6 +5,9 @@
   * [List of conjectures](https://en.wikipedia.org/wiki/List_of_conjectures)
   * [DARPA expMath: Exponentiating Mathematics](https://www.darpa.mil/research/programs/expmath-exponential-mathematics)
 * [Daily Challenge](https://www.youtube.com/@PoShenLoh) with [Po-Shen Loh](https://en.wikipedia.org/wiki/Po-Shen_Loh)
+* [Transcendental number](https://en.wikipedia.org/wiki/Transcendental_number)
+  * [Pi](https://en.wikipedia.org/wiki/Pi)
+  * [e (mathematical constant)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
 ---
 * [Pythagoras](https://en.wikipedia.org/wiki/Pythagoras) 570&mdash;495 BC
   * [Pythagorean theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) 
@@ -27,6 +30,8 @@
   * [Faltings's theorem](https://en.wikipedia.org/wiki/Faltings%27s_theorem)
 * [Kurt Gödel](https://en.wikipedia.org/wiki/Kurt_G%C3%B6del) 1906&mdash;1978
   * [Gödel's incompleteness theorems](https://en.wikipedia.org/wiki/G%C3%B6del's_incompleteness_theorems) 1931
+* [Alexander Gelfond](https://en.wikipedia.org/wiki/Alexander_Gelfond) 1906&mdash;1968
+  * [Gelfond's constant](https://en.wikipedia.org/wiki/Gelfond%27s_constant)
 * [Paul Erdős](https://en.wikipedia.org/wiki/Paul_Erd%C5%91s) 1913&mdash;1996
   * [List of people by Erdős number](https://en.wikipedia.org/wiki/List_of_people_by_Erd%C5%91s_number)
   * [Ronald Graham](https://en.wikipedia.org/wiki/Ronald_Graham) 1935&mdash;2020
