@@ -699,3 +699,5 @@ Source: [Data Science Dojo](https://www.linkedin.com/posts/data-science-dojo_gen
   * [SenseNova](https://www.sensetime.com/en/news-detail/51168278)
 * [Tencent](https://en.wikipedia.org/wiki/Tencent)
   * [Tencent Cloud AI Digital Human](https://www.tencentcloud.com/products/ivh)
+  * [Tencent Hy](https://en.wikipedia.org/wiki/Tencent_Hy)
+  * [WorkBuddy](https://en.wikipedia.org/wiki/WorkBuddy)
