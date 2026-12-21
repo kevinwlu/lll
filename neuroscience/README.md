@@ -31,6 +31,8 @@
   * [Neurobiological effects of physical exercise](https://en.wikipedia.org/wiki/Neurobiological_effects_of_physical_exercise)
   * [Dopamine](https://en.wikipedia.org/wiki/Dopamine)
   * [Endorphins](https://en.wikipedia.org/wiki/Endorphins)
+* [Cerebrospinal fluid](https://en.wikipedia.org/wiki/Cerebrospinal_fluid) (CSF)
+  * [Increased CSF drainage by non-invasive manipulation of cervical lymphatics](https://www.nature.com/articles/s41586-025-09052-5)
 * [Dopamine](https://en.wikipedia.org/wiki/Dopamine)
 * [Elizabeth Koch](https://en.wikipedia.org/wiki/Elizabeth_Koch_(publisher)), [Unlikely Collaborators](https://www.unlikelycollaborators.com/), [Tiny Blue Dot Foundation](https://www.tinybluedotfoundation.org/), and [Perception Box](https://www.tinybluedotfoundation.org/perception-box)
 * [Helen Fisher (anthropologist)](https://en.wikipedia.org/wiki/Helen_Fisher_(anthropologist)) 1945&mdash;2024
