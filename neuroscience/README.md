@@ -33,8 +33,10 @@
   * [Endorphins](https://en.wikipedia.org/wiki/Endorphins)
 * [Cerebrospinal fluid](https://en.wikipedia.org/wiki/Cerebrospinal_fluid) (CSF)
   * [Choroid plexus](https://en.wikipedia.org/wiki/Choroid_plexus)
+  * [Cerebrospinal fluid leak](https://en.wikipedia.org/wiki/Cerebrospinal_fluid_leak)
   * [Hydrocephalus](https://en.wikipedia.org/wiki/Hydrocephalus)
-  * [Increased CSF drainage by non-invasive manipulation of cervical lymphatics](https://www.nature.com/articles/s41586-025-09052-5)
+  * [Increased CSF drainage by non-invasive manipulation of cervical lymphatics](https://www.nature.com/articles/s41586-025-09052-5), June 4, 2025
+  * [Superficial cervical lymph nodes](https://en.wikipedia.org/wiki/Superficial_cervical_lymph_nodes)
 * [Dopamine](https://en.wikipedia.org/wiki/Dopamine)
 * [Elizabeth Koch](https://en.wikipedia.org/wiki/Elizabeth_Koch_(publisher)), [Unlikely Collaborators](https://www.unlikelycollaborators.com/), [Tiny Blue Dot Foundation](https://www.tinybluedotfoundation.org/), and [Perception Box](https://www.tinybluedotfoundation.org/perception-box)
 * [Helen Fisher (anthropologist)](https://en.wikipedia.org/wiki/Helen_Fisher_(anthropologist)) 1945&mdash;2024
