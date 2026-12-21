@@ -32,8 +32,9 @@
   * [Dopamine](https://en.wikipedia.org/wiki/Dopamine)
   * [Endorphins](https://en.wikipedia.org/wiki/Endorphins)
 * [Cerebrospinal fluid](https://en.wikipedia.org/wiki/Cerebrospinal_fluid) (CSF)
-  * [Choroid plexus](https://en.wikipedia.org/wiki/Choroid_plexus)
   * [Cerebrospinal fluid leak](https://en.wikipedia.org/wiki/Cerebrospinal_fluid_leak)
+  * [Cervical lymph nodes](https://en.wikipedia.org/wiki/Cervical_lymph_nodes)
+  * [Choroid plexus](https://en.wikipedia.org/wiki/Choroid_plexus)
   * [Hydrocephalus](https://en.wikipedia.org/wiki/Hydrocephalus)
   * [Increased CSF drainage by non-invasive manipulation of cervical lymphatics](https://www.nature.com/articles/s41586-025-09052-5), June 4, 2025
   * [Superficial cervical lymph nodes](https://en.wikipedia.org/wiki/Superficial_cervical_lymph_nodes)
