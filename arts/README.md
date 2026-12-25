@@ -16,6 +16,7 @@
   * [Jacob Cats](https://en.wikipedia.org/wiki/Jacob_Cats) 1577&mdash;1660
 * [*Las Meninas*](https://en.wikipedia.org/wiki/Las_Meninas) 1656 by [Diego Velázquez](https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez) 1599&mdash;1660
 * [Giuseppe Castiglione](https://en.wikipedia.org/wiki/Giuseppe_Castiglione_(Jesuit_painter)) 1688&mdash;1766
+* [William Hogarth](https://en.wikipedia.org/wiki/William_Hogarth) 1697&mdash;1764
 * [*The Great Wave off Kanagawa*](https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa) 1831 by [Katsushika Hokusai](https://en.wikipedia.org/wiki/Hokusai) 1760&mdash;1849
 * [George Chinnery](https://en.wikipedia.org/wiki/George_Chinnery) 1774&mdash;1852
 * [Utagawa Hiroshige](https://en.wikipedia.org/wiki/Hiroshige) 1797&mdash;1858
