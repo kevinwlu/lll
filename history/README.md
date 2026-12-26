@@ -34,6 +34,8 @@
 * [*Gung ho*](https://en.wikipedia.org/wiki/Gung_ho)
 * [Mulligan (games)](https://en.wikipedia.org/wiki/Mulligan_(games))
 * [Anachronism](https://en.wikipedia.org/wiki/Anachronism)
+* [National Endowment for the Humanities](https://en.wikipedia.org/wiki/National_Endowment_for_the_Humanities)
+  * ["Terrific in Denunciation"](https://www.neh.gov/humanities/2008/januaryfebruary/feature/terrific-in-denunciation)
 ---
 * [Chichen Itza](https://en.wikipedia.org/wiki/Chichen_Itza)
 * [History of the Incas](https://en.wikipedia.org/wiki/History_of_the_Incas)
