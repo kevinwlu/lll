@@ -304,6 +304,8 @@
   * [New France](https://en.wikipedia.org/wiki/New_France)
   * [Basque](https://en.wikipedia.org/wiki/Basques)
 * [Booker Prize](https://en.wikipedia.org/wiki/Booker_Prize)
+* [Climate fiction](https://en.wikipedia.org/wiki/Climate_fiction) (cli-fi)
+* [Science fiction](https://en.wikipedia.org/wiki/Science_fiction) (sci-fi)
 ## Language
 * [Color term](https://en.wikipedia.org/wiki/Color_term)
 * [Cuneiform](https://en.wikipedia.org/wiki/Cuneiform)
