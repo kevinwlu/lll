@@ -10,6 +10,7 @@
 * [Fischer–Tropsch process](https://en.wikipedia.org/wiki/Fischer%E2%80%93Tropsch_process)
 * [Flame retardant](https://en.wikipedia.org/wiki/Flame_retardant)
   * [Conflagration](https://en.wikipedia.org/wiki/Conflagration)
+* [George M. Whitesides](https://en.wikipedia.org/wiki/George_M._Whitesides) 1939&mdash;2026
 * [Hai-Lung Dai](https://en.wikipedia.org/wiki/Hai-Lung_Dai)
 * [Henri B. Kagan](https://en.wikipedia.org/wiki/Henri_B._Kagan) and [Kensō Soai](https://en.wikipedia.org/wiki/Kens%C5%8D_Soai)
   * [Nobel Prizes 2026](https://www.nobelprize.org/all-nobel-prizes-2026/)
